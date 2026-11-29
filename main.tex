@@ -7,6 +7,9 @@
 \newif\ifswedish
 \swedishfalse % use \swedishtrue to change the language to Swedish
 
+\newif\iftoc
+\toctrue % use \tocfalse to omit the table of contents
+
 % \setcounter{secnumdepth}{0} % disable section numbering
 % \setcounter{tocdepth}{1} % exclude subsections from toc
 
@@ -32,8 +35,10 @@
 
 \pagenumbering{roman}
 \input{titlepage} % or use \maketitle
-\setcounter{page}{2} % avoids duplicate page warning
-\tableofcontents\clearpage
+\iftoc
+    \setcounter{page}{2} % avoids duplicate page warning
+    \tableofcontents\clearpage
+\fi
 \pagenumbering{arabic}
 
 
