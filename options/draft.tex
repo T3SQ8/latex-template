@@ -1,0 +1,20 @@
+%%%%%%%%%%%%%%
+% DRAFT MODE %
+%%%%%%%%%%%%%%
+
+% Must be loaded before \documentclass. Equivalent to adding `draft` to the
+% class options: marks overfull boxes, replaces images with frames, disables
+% hyperlinks, etc. Useful if compilation is slow.
+
+\makeatletter
+\PassOptionsToClass{draft}{article}
+\AddToHook{class/after}{\xdef\@classoptionslist{\@classoptionslist,draft}} % make it global so packages see it too
+\makeatother
+
+% hide figures and tables
+\AddToHook{begindocument/before}{%
+    \RenewDocumentEnvironment{figure}{o +b}{}{}%
+    \RenewDocumentEnvironment{figure*}{o +b}{}{}%
+    \RenewDocumentEnvironment{table}{o +b}{}{}%
+    \RenewDocumentEnvironment{table*}{o +b}{}{}%
+}

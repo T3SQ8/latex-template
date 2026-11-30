@@ -77,6 +77,7 @@ file.
 | `options/commands.tex` | Custom document commands |
 | `options/fonts.tex` | Optional font configuration; requires LuaLaTeX or XeLaTeX |
 | `options/extras.tex` | Optional additional settings |
+| `options/draft.tex` | Optional draft mode that also hides figures and tables; must be loaded before `\documentclass` |
 
 The document currently contains placeholder prose, a sample figure, and example
 citation keys. Replace these before submitting or publishing your report.
