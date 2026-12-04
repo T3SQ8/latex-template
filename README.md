@@ -59,25 +59,27 @@ file.
 
 ## Project Layout
 
-| File | Purpose |
-| --- | --- |
-| `main.tex` | Document settings, option loading, and sample report content |
-| `metadata.tex` | Title, course, date, authors, abstract, and title-page image/note |
-| `titlepage.tex` | Title-page layout; shows only the metadata fields that are defined |
-| `references.bib` | Bibliography database (contains example references) |
-| `latexmkrc` | Selects pdfLaTeX and puts auxiliary files in `.build/` |
-| `options/base.tex` | Page layout and common packages |
-| `options/colors.tex` | Color definitions |
-| `options/mathematics.tex` | Math and units support |
-| `options/captions.tex` | Caption formatting |
-| `options/code.tex` | Source-code listing style |
-| `options/fancy.tex` | Headers and footers |
-| `options/references.tex` | `biblatex` configuration and bibliography source |
-| `options/appendix.tex` | Appendix support |
-| `options/commands.tex` | Custom document commands |
-| `options/fonts.tex` | Optional font configuration; requires LuaLaTeX or XeLaTeX |
-| `options/extras.tex` | Optional additional settings |
-| `options/draft.tex` | Optional draft mode that also hides figures and tables; must be loaded before `\documentclass` |
+| File                      | Purpose                                                                                        |
+|---------------------------|------------------------------------------------------------------------------------------------|
+| `main.tex`                | Document settings, option loading, and sample report content                                   |
+| `metadata.tex`            | Title, course, date, authors, abstract, and title-page image/note                              |
+| `titlepage.tex`           | Title-page layout; shows only the metadata fields that are defined                             |
+| `references.bib`          | Bibliography database (contains example references)                                            |
+| `latexmkrc`               | Selects pdfLaTeX and puts auxiliary files in `.build/`                                         |
+| `options/code.tex`        | Source-code listing style and verbatim text handling                                           |
+| `options/base.tex`        | Page layout and common packages                                                                |
+| `options/colors.tex`      | Color definitions                                                                              |
+| `options/mathematics.tex` | Math and units support                                                                         |
+| `options/figures.tex`     | Custom figure/table placement and caption formatting                                           |
+| `options/fancy.tex`       | Headers and footers                                                                            |
+| `options/references.tex`  | `biblatex` configuration and bibliography source                                               |
+| `options/appendix.tex`    | Appendix support                                                                               |
+| `options/commands.tex`    | Custom document commands                                                                       |
+| `options/fonts.tex`       | Optional font configuration; requires LuaLaTeX or XeLaTeX                                      |
+| `options/sections.tex`    | Custom heading formatting                                                                      |
+| `options/extras.tex`      | Optional additional settings                                                                   |
+| `options/footnotes.tex`   | Custom footnote layout via `footmisc`                                                          |
+| `options/draft.tex`       | Optional draft mode that also hides figures and tables; must be loaded before `\documentclass` |
 
 The document currently contains placeholder prose, a sample figure, and example
 citation keys. Replace these before submitting or publishing your report.
